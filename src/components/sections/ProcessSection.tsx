@@ -7,33 +7,33 @@ const steps = [
     {
         number: "01",
         icon: Search,
-        title: "Understand Business Needs",
+        title: "Discovery & Strategy",
         description:
-            "We start with a detailed discovery call to understand your goals, culture, technical requirements, and timelines.",
+            "We map your business goals and identify the highest-leverage AI opportunities.",
         color: "from-[#007074] to-[#00898e]",
     },
     {
         number: "02",
         icon: Map,
-        title: "Build Strategy",
+        title: "AI Architecture Design",
         description:
-            "Our team crafts a tailored engagement plan — whether that's a hiring pipeline, AI solution architecture, or a development roadmap.",
+            "Custom multi-agent systems and workflows engineered for your exact use cases.",
         color: "from-[#F58220] to-[#FF9F43]",
     },
     {
         number: "03",
         icon: Rocket,
-        title: "Deploy Talent / Technology",
+        title: "Rapid Development",
         description:
-            "We execute with speed and precision — shortlisting candidates within 24 hours or delivering your first product milestone on schedule.",
+            "Agile sprints with weekly demos so you always see progress.",
         color: "from-[#004AAD] to-[#007074]",
     },
     {
         number: "04",
         icon: TrendingUp,
-        title: "Optimize & Scale",
+        title: "Launch & Optimize",
         description:
-            "Post-deployment, we monitor, iterate, and continuously optimize — ensuring long-term success and scaling as your business grows.",
+            "Continuous monitoring, training, and performance improvement.",
         color: "from-[#007074] to-[#F58220]",
     },
 ]
@@ -55,13 +55,13 @@ export default function ProcessSection() {
                         Our Process
                     </div>
                     <h2 className="text-4xl md:text-5xl font-black text-slate-900 mb-5">
-                        From Brief to{" "}
+                        How We Deliver{" "}
                         <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#007074] to-[#F58220]">
-                            Breakthrough
+                            Intelligence
                         </span>
                     </h2>
                     <p className="text-slate-500 text-lg max-w-xl mx-auto">
-                        A battle-tested four-step framework that delivers results — every time.
+                        A 4-week transformation framework that delivers results — every time.
                     </p>
                 </motion.div>
 

@@ -67,7 +67,7 @@ export default function Hero() {
                     className="inline-flex items-center gap-2 bg-[#007074]/10 border border-[#007074]/20 text-[#007074] px-5 py-2 rounded-full text-sm font-semibold mb-8"
                 >
                     <Sparkles size={14} className="text-[#F58220]" />
-                    Staffing · AI Solutions · Technology
+                    Enterprise AI Solutions
                     <Sparkles size={14} className="text-[#F58220]" />
                 </motion.div>
 
@@ -78,10 +78,10 @@ export default function Hero() {
                     transition={{ duration: 0.7, delay: 0.1 }}
                     className="text-5xl md:text-7xl font-black tracking-tight text-slate-900 leading-[1.05] mb-6"
                 >
-                    Powering Businesses
+                    AI that works.
                     <br />
                     <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#007074] via-[#00898e] to-[#F58220]">
-                        with Talent &amp; Technology
+                        Businesses that thrive.
                     </span>
                 </motion.h1>
 
@@ -92,8 +92,8 @@ export default function Hero() {
                     transition={{ duration: 0.7, delay: 0.2 }}
                     className="text-lg md:text-xl text-slate-500 max-w-2xl mx-auto mb-10 leading-relaxed"
                 >
-                    We connect companies with exceptional talent and build intelligent digital solutions —
-                    from staffing to AI-powered automation.
+                    We build intelligent digital experiences — AI websites, autonomous agents, chatbots,
+                    and multi-agent systems that transform how your business operates.
                 </motion.p>
 
                 {/* CTAs */}
@@ -108,7 +108,7 @@ export default function Hero() {
                         href="#contact"
                         className="group flex items-center gap-2 bg-gradient-to-r from-[#007074] to-[#005a5e] hover:from-[#005a5e] hover:to-[#007074] text-white px-8 py-4 rounded-full text-base font-semibold transition-all shadow-xl shadow-[#007074]/25 hover:shadow-[#007074]/40 hover:scale-105"
                     >
-                        Get Started
+                        Get Your AI Strategy
                         <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
                     </Link>
                     <Link
@@ -117,7 +117,7 @@ export default function Hero() {
                         className="group flex items-center gap-2 bg-white hover:bg-slate-50 text-slate-800 border border-slate-200 hover:border-[#007074]/30 px-8 py-4 rounded-full text-base font-semibold transition-all shadow-lg hover:shadow-xl hover:scale-105"
                     >
                         <Play size={14} className="text-[#F58220] fill-[#F58220]" />
-                        Book a Consultation
+                        Book Consultation
                     </Link>
                 </motion.div>
 
@@ -129,10 +129,10 @@ export default function Hero() {
                     className="flex flex-wrap items-center justify-center gap-8 md:gap-12"
                 >
                     {[
-                        { value: "100+", label: "Companies Served" },
-                        { value: "500+", label: "Professionals Placed" },
-                        { value: "10+", label: "Industries Covered" },
-                        { value: "24hr", label: "Turnaround Time" },
+                        { value: "14", label: "Countries Served" },
+                        { value: "87%", label: "Support Ticket Reduction" },
+                        { value: "4.8×", label: "Average ROI (6 Months)" },
+                        { value: "14 days", label: "To First Live AI Agent" },
                     ].map((stat) => (
                         <div key={stat.label} className="text-center">
                             <div className="text-2xl md:text-3xl font-black text-slate-900">{stat.value}</div>
@@ -149,19 +149,7 @@ export default function Hero() {
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.6, delay: 0.8 }}
             >
-                <motion.div
-                    animate={{ y: [0, -10, 0] }}
-                    transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
-                    className="relative"
-                >
-                    <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#007074] to-[#F58220] flex items-center justify-center shadow-2xl shadow-[#007074]/30">
-                        <Bot size={28} className="text-white" />
-                    </div>
-                    <div className="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-green-400 border-2 border-white animate-pulse" />
-                    <div className="absolute -bottom-8 left-1/2 -translate-x-1/2 bg-slate-900 text-white text-xs px-3 py-1 rounded-full whitespace-nowrap font-medium">
-                        AI-Powered ✨
-                    </div>
-                </motion.div>
+               
             </motion.div>
 
             {/* Scroll indicator */}

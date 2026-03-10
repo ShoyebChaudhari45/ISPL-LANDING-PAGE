@@ -12,10 +12,10 @@ const footerLinks = {
         { name: "Contact", href: "#contact" },
     ],
     Services: [
-        { name: "IT Staffing", href: "#services" },
-        { name: "AI Agents & Chatbots", href: "#services" },
-        { name: "Website Development", href: "#services" },
-        { name: "Automation Solutions", href: "#services" },
+        { name: "AI-Enabled Websites", href: "#services" },
+        { name: "AI Chatbots & Voice Agents", href: "#services" },
+        { name: "Autonomous AI Agents", href: "#services" },
+        { name: "AI Workflow Automation", href: "#services" },
     ],
     Legal: [
         { name: "Privacy Policy", href: "#" },
@@ -45,8 +45,7 @@ export default function Footer() {
                             />
                         </div>
                         <p className="text-sm leading-relaxed mb-6 max-w-xs">
-                            A modern staffing and technology solutions company helping businesses hire top talent and
-                            build intelligent digital systems — from AI to automation.
+                            We build intelligent digital experiences — AI websites, autonomous agents, chatbots, and multi-agent systems that transform how your business operates.
                         </p>
                         {/* Socials */}
                         <div className="flex items-center gap-3">
@@ -107,7 +106,7 @@ export default function Footer() {
                         </a>
                     </div>
                     <p className="text-xs text-slate-600">
-                        © {new Date().getFullYear()} Idyllic Services Pvt. Ltd. All rights reserved.
+                        © {new Date().getFullYear()} Idyllic Technologies Pvt. Ltd. • Pune, India
                     </p>
                 </div>
             </div>

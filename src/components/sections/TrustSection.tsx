@@ -4,11 +4,11 @@ import { motion } from "framer-motion"
 import { Users, Bot, Globe, Zap, Briefcase, CheckCircle2 } from "lucide-react"
 
 const strengths = [
-    { icon: Briefcase, label: "IT Staffing", desc: "Top-tier technical talent, fast" },
-    { icon: Bot, label: "AI Agents & Chatbots", desc: "Intelligent automation assistants" },
-    { icon: Globe, label: "Website Development", desc: "Modern, scalable digital platforms" },
-    { icon: Zap, label: "Automation Solutions", desc: "Streamline business workflows" },
-    { icon: Users, label: "Talent Acquisition", desc: "Right fit, at the right time" },
+    { icon: Briefcase, label: "AI-Enabled Websites", desc: "Dynamic, conversion-focused websites" },
+    { icon: Bot, label: "AI Chatbots & Voice Agents", desc: "24/7 intelligent support" },
+    { icon: Globe, label: "Autonomous AI Agents", desc: "Self-operating business workflows" },
+    { icon: Zap, label: "AI Workflow Automation", desc: "End-to-end automation at scale" },
+    { icon: Users, label: "AI Consulting & Strategy", desc: "12-month transformation roadmap" },
 ]
 
 export default function TrustSection() {
@@ -28,13 +28,13 @@ export default function TrustSection() {
                         Trusted Partner
                     </div>
                     <h2 className="text-4xl md:text-5xl font-black text-slate-900 mb-4">
-                        Trusted Staffing &amp;{" "}
+                        We don&apos;t just add AI.{" "}
                         <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#007074] to-[#F58220]">
-                            Technology Partner
+                            We rebuild your digital core.
                         </span>
                     </h2>
                     <p className="text-slate-500 text-lg max-w-xl mx-auto">
-                        One partner for all your talent and technology needs — fast, reliable, and AI-driven.
+                        Idyllic partners with ambitious companies to replace outdated infrastructure with intelligent, autonomous systems that learn, adapt, and grow with your business.
                     </p>
                 </motion.div>
 
@@ -70,10 +70,10 @@ export default function TrustSection() {
                     className="mt-12 bg-gradient-to-r from-[#007074] to-[#005a5e] rounded-2xl p-8 text-center text-white"
                 >
                     <p className="text-2xl font-black tracking-tight">
-                        100% Results. Zero Fluff. <span className="text-[#F58220]">Powered by AI.</span>
+                        Real AI. Real results. <span className="text-[#F58220]">Deployed in 14 days.</span>
                     </p>
                     <p className="text-teal-100 mt-2 text-sm">
-                        Find the right fit, at the right time — every single time.
+                        87% support reduction. 340% more qualified leads. Average 4.8× ROI in the first 6 months.
                     </p>
                 </motion.div>
             </div>

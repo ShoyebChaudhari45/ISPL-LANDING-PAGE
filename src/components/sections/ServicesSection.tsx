@@ -7,36 +7,36 @@ import Link from "next/link"
 const services = [
     {
         icon: Users,
-        title: "IT Staffing",
+        title: "AI-Enabled Websites",
         description:
-            "Rapidly deploy top-tier technical talent matched to your culture. From developers to architects, we find the right fit within 24 hours.",
-        features: ["Technical Screening", "Culture Matching", "24hr Turnaround"],
+            "Dynamic, conversion-focused websites that adapt in real-time using AI. Static is dead.",
+        features: ["Real-time Adaptation", "Conversion-Focused", "AI-Powered"],
         gradient: "from-[#007074] to-[#00898e]",
         badge: "Most Popular",
     },
     {
         icon: Bot,
-        title: "AI Agents & Chatbots",
+        title: "AI Chatbots & Voice Agents",
         description:
-            "Custom intelligent assistants for customer support, lead generation, and business automation — trained on your specific workflows.",
+            "24/7 intelligent support that understands context, qualifies leads, and closes deals.",
         features: ["Custom Training", "Multi-platform", "24/7 Operation"],
         gradient: "from-[#F58220] to-[#FF9F43]",
         badge: "New",
     },
     {
         icon: Globe,
-        title: "Website Development",
+        title: "Autonomous AI Agents",
         description:
-            "Modern, scalable, high-performance websites and web applications built with next-generation technologies and SEO best practices.",
-        features: ["React / Next.js", "SEO Optimized", "Mobile First"],
+            "Self-operating agents that handle entire workflows — from lead nurturing to invoice processing.",
+        features: ["Multi-Agent", "Workflow Handling", "Self-Operating"],
         gradient: "from-[#007074] to-[#004AAD]",
         badge: null,
     },
     {
         icon: Zap,
-        title: "Automation Solutions",
+        title: "AI Workflow Automation",
         description:
-            "Streamline repetitive workflows with intelligent automation — saving your team time and eliminating human error across processes.",
+            "End-to-end automation that removes manual work and scales without adding headcount.",
         features: ["Workflow Automation", "API Integration", "Real-time Analytics"],
         gradient: "from-[#F58220] to-[#007074]",
         badge: null,
@@ -60,14 +60,14 @@ export default function ServicesSection() {
                         Our Services
                     </div>
                     <h2 className="text-4xl md:text-5xl font-black text-slate-900 mb-5">
-                        Everything Your Business
+                        AI Solutions That
                         <br />
                         <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#007074] to-[#F58220]">
-                            Needs to Scale
+                            Deliver Results
                         </span>
                     </h2>
                     <p className="text-slate-500 text-lg max-w-xl mx-auto">
-                        From hiring world-class talent to deploying cutting-edge AI — we're your end-to-end growth partner.
+                        We don&apos;t just add AI. We rebuild your digital core with intelligent, autonomous systems that learn, adapt, and grow with your business.
                     </p>
                 </motion.div>
 

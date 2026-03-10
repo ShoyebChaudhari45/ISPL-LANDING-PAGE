@@ -5,11 +5,12 @@ import { motion } from "framer-motion"
 import { Send, CheckCircle2, User, Mail, Building2, MessageSquare, ChevronDown } from "lucide-react"
 
 const services = [
-    "IT Staffing",
-    "AI Agents & Chatbots",
-    "Website Development",
-    "Automation Solutions",
-    "Talent Acquisition",
+    "AI-Enabled Websites",
+    "AI Chatbots & Voice Agents",
+    "Autonomous AI Agents",
+    "Multi-Agent Systems",
+    "AI Workflow Automation",
+    "AI Consulting & Strategy",
     "Other",
 ]
 
@@ -50,14 +51,13 @@ export default function ContactForm() {
                             Get In Touch
                         </div>
                         <h2 className="text-4xl md:text-5xl font-black text-slate-900 mb-6 leading-tight">
-                            Let&apos;s Build Something{" "}
+                            Let&apos;s architect your{" "}
                             <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#007074] to-[#F58220]">
-                                Exceptional
+                                AI advantage.
                             </span>
                         </h2>
                         <p className="text-slate-500 text-lg mb-10 leading-relaxed">
-                            Whether you&apos;re looking to hire top talent or build an AI-powered solution — our team is ready
-                            to help you scale.
+                            Our team will review your business goals and deliver a tailored 90-day AI transformation roadmap — completely free.
                         </p>
 
                         <div className="space-y-6">
@@ -112,7 +112,7 @@ export default function ContactForm() {
                             </motion.div>
                         ) : (
                             <div className="bg-white border border-slate-100 rounded-3xl p-8 shadow-xl shadow-slate-200/50">
-                                <h3 className="text-xl font-bold text-slate-900 mb-6">Request a Consultation</h3>
+                                <h3 className="text-xl font-bold text-slate-900 mb-6">Book Free AI Strategy Session</h3>
                                 <form onSubmit={handleSubmit} className="space-y-5">
                                     {fields.map(({ key, label, icon: Icon, type, placeholder }) => (
                                         <div key={key}>
@@ -182,7 +182,7 @@ export default function ContactForm() {
                                         ) : (
                                             <>
                                                 <Send size={15} />
-                                                Request Consultation
+                                                Submit for Free AI Strategy Session
                                             </>
                                         )}
                                     </motion.button>

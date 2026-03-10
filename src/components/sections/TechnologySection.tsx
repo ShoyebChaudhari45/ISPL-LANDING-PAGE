@@ -13,7 +13,7 @@ const technologies = [
 ]
 
 const techBrands = [
-    "OpenAI", "Google AI", "AWS", "Vercel", "Next.js", "React", "Python", "Node.js", "Azure", "Zapier"
+    "OpenAI", "Anthropic", "LangChain", "Vercel AI", "Groq", "Next.js", "React", "Python", "Node.js", "Azure"
 ]
 
 export default function TechnologySection() {

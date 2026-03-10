@@ -22,15 +22,15 @@ export default function CTASection() {
                     transition={{ duration: 0.6 }}
                 >
                     <h2 className="text-5xl md:text-6xl font-black text-white mb-6 leading-tight">
-                        Ready to Scale
+                        The Future Belongs to
                         <br />
                         <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#00c4cc] to-[#F58220]">
-                            Your Business?
+                            Businesses That Move First.
                         </span>
                     </h2>
 
                     <p className="text-slate-400 text-xl mb-12 leading-relaxed max-w-xl mx-auto">
-                        Join 100+ companies who trust Idyllic Services to deliver talent and technology that drives real growth.
+                        Don&apos;t wait for your competitors to adopt AI. Let Idyllic build your intelligent advantage today.
                     </p>
 
                     <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -40,14 +40,14 @@ export default function CTASection() {
                             className="group flex items-center gap-2 bg-gradient-to-r from-[#007074] to-[#005a5e] hover:from-[#005a5e] hover:to-[#007074] text-white px-8 py-4 rounded-full font-semibold transition-all shadow-2xl shadow-[#007074]/30 hover:shadow-[#007074]/50 hover:scale-105 text-base"
                         >
                             <MessageCircle size={16} />
-                            Talk to an Expert
+                            Start Your Transformation
                         </Link>
                         <Link
                             id="cta-start-project"
                             href="#contact"
                             className="group flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/20 hover:border-white/30 px-8 py-4 rounded-full font-semibold transition-all hover:scale-105 text-base backdrop-blur-sm"
                         >
-                            Start a Project
+                            Book Free AI Strategy
                             <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
                         </Link>
                     </div>

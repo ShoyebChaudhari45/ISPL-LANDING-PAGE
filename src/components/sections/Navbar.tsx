@@ -68,13 +68,13 @@ export default function Navbar() {
                         href="#contact"
                         className="text-sm font-medium text-slate-700 hover:text-[#007074] transition-colors px-4 py-2"
                     >
-                        Book a Consultation
+                        Book Consultation
                     </Link>
                     <Link
                         href="#contact"
                         className="bg-gradient-to-r from-[#007074] to-[#005a5e] hover:from-[#005a5e] hover:to-[#007074] text-white px-6 py-2.5 rounded-full text-sm font-semibold transition-all shadow-lg shadow-[#007074]/25 hover:shadow-[#007074]/40 hover:scale-105"
                     >
-                        Get Started
+                        Talk to us
                     </Link>
                 </div>
 
@@ -116,7 +116,7 @@ export default function Navbar() {
                                     onClick={() => setIsOpen(false)}
                                     className="bg-gradient-to-r from-[#007074] to-[#005a5e] text-white px-6 py-3 rounded-xl text-center font-semibold"
                                 >
-                                    Get Started
+                                    Talk to us
                                 </Link>
                             </div>
                         </div>

@@ -5,10 +5,10 @@ import { motion, useInView } from "framer-motion"
 import { Trophy, Users, Globe, Cpu } from "lucide-react"
 
 const stats = [
-    { icon: Trophy, value: 100, suffix: "+", label: "Companies Served", desc: "Across multiple industries" },
-    { icon: Users, value: 500, suffix: "+", label: "Professionals Placed", desc: "Verified experts" },
-    { icon: Globe, value: 10, suffix: "+", label: "Industries Covered", desc: "Globally & locally" },
-    { icon: Cpu, value: 500, suffix: "K+", label: "Talent Community", desc: "Verified professionals" },
+    { icon: Trophy, value: 87, suffix: "%", label: "Support Ticket Reduction", desc: "Global logistics company after deploying AI agents" },
+    { icon: Users, value: 340, suffix: "%", label: "Qualified Lead Increase", desc: "SaaS platform with intelligent website & chatbot" },
+    { icon: Globe, value: 14, suffix: "", label: "Countries Served", desc: "Forward-thinking leaders worldwide" },
+    { icon: Cpu, value: 14, suffix: " days", label: "First Live AI Agent", desc: "From kickoff to deployment" },
 ]
 
 function AnimatedCounter({ target, suffix, isActive }: { target: number; suffix: string; isActive: boolean }) {
@@ -73,7 +73,7 @@ export default function WhyUs() {
                         </span>
                     </h2>
                     <p className="text-slate-400 text-lg max-w-xl mx-auto">
-                        Our track record reflects our commitment to quality, speed, and lasting partnerships.
+                        Real AI. Real results. Our track record reflects our commitment to delivering measurable business impact.
                     </p>
                 </motion.div>
 
@@ -110,18 +110,18 @@ export default function WhyUs() {
                 >
                     {[
                         {
-                            title: "AI-Driven Matching",
-                            desc: "Our proprietary AI scores candidates on skills, culture, and experience — eliminating guesswork.",
+                            title: "Business-first AI",
+                            desc: "Every solution is designed around your revenue goals, not just cool technology.",
                             color: "from-[#007074] to-[#00898e]",
                         },
                         {
-                            title: "24-Hour Turnaround",
-                            desc: "From initial brief to shortlisted candidates in less than a working day. No delays.",
+                            title: "Enterprise-grade Security",
+                            desc: "SOC 2, GDPR, and ISO 27001 compliant from day one.",
                             color: "from-[#F58220] to-[#FF9F43]",
                         },
                         {
-                            title: "End-to-End Partner",
-                            desc: "Whether it's a developer, AI system, or full website — we're your single-window solution.",
+                            title: "Human + AI Collaboration",
+                            desc: "We never replace your team — we multiply their capability.",
                             color: "from-[#004AAD] to-[#007074]",
                         },
                     ].map((card, i) => (
